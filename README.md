@@ -492,3 +492,28 @@ sum by (event_type) (
   count_over_time({job="suricata"} | json [1m])
 )
 ```
+
+```
+echo "===== SSH ====="
+sudo ss -tulpn | grep :22
+
+echo "===== WEB SERVER ====="
+sudo ss -tulpn | grep :80
+
+echo "===== DNS ====="
+sudo ss -tulpn | grep :53
+
+echo "===== MYSQL ====="
+sudo ss -tulpn | grep :3306
+
+echo "===== MAIL SERVER ====="
+sudo ss -tulpn | grep :25
+
+echo "===== GRAFANA ====="
+sudo ss -tulpn | grep :3000
+
+echo "===== LOKI ====="
+sudo ss -tulpn | grep :3100
+
+echo "===== PROMTAIL ====="
+sudo ss -tulpn | grep :9080
